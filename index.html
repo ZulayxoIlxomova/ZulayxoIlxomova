@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zulayho Ilhomova — Python Backend Developer</title>
+  <meta name="description" content="Zulayho Ilhomova — Python Backend Developer portfolio. Django, REST API, PostgreSQL, Cybersecurity." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">{</span> Zulayho Ilhomova <span class="logo-bracket">}</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" data-uz="O'zim haqimda" data-en="About">O'zim haqimda</a></li>
+        <li><a href="#skills" data-uz="Ko'nikmalar" data-en="Skills">Ko'nikmalar</a></li>
+        <li><a href="#projects" data-uz="Loyihalar" data-en="Projects">Loyihalar</a></li>
+        <li><a href="#experience" data-uz="Tajriba" data-en="Experience">Tajriba</a></li>
+        <li><a href="#certificates" data-uz="Sertifikatlar" data-en="Certificates">Sertifikatlar</a></li>
+        <li><a href="#contact" data-uz="Bog'lanish" data-en="Contact">Bog'lanish</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">&#127769;</button>
+      <button class="lang-toggle" id="langToggle" aria-label="Toggle language">
+        <span class="lang-label" id="langLabel">EN</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge" data-uz="// backend_developer.py" data-en="// backend_developer.py">// backend_developer.py</div>
+        <h1 class="hero-name">Zulayho Ilhomova</h1>
+        <p class="hero-title" data-uz="Python Backend Developer" data-en="Python Backend Developer">Python Backend Developer</p>
+        <p class="hero-description" data-uz="Ma'lumotlar bilan ishlash va server arxitekturasini loyihalashga ixtisoslashgan dasturchi" data-en="Developer specialized in data processing and server architecture design">Ma'lumotlar bilan ishlash va server arxitekturasini loyihalashga ixtisoslashgan dasturchi</p>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number" data-count="4">0</span><span class="stat-plus">+</span>
+            <span class="stat-label" data-uz="Loyihalar" data-en="Projects">Loyihalar</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="5">0</span><span class="stat-plus">+</span>
+            <span class="stat-label" data-uz="Texnologiyalar" data-en="Technologies">Texnologiyalar</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="1">0</span>
+            <span class="stat-label" data-uz="Sertifikat" data-en="Certificate">Sertifikat</span>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary" data-uz="Loyihalarni ko'rish" data-en="View Projects">Loyihalarni ko'rish</a>
+          <a href="#contact" class="btn btn-outline" data-uz="Bog'lanish" data-en="Contact Me">Bog'lanish</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="avatar-ring">
+          <div class="avatar">
+            <div class="avatar-illustration">
+                <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="codeBg" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#1C1917"/>
+                            <stop offset="100%" stop-color="#292524"/>
+                        </linearGradient>
+                        <filter id="orangeGlow" x="-20%" y="-20%" width="140%" height="140%">
+                            <feGaussianBlur stdDeviation="6" result="blur"/>
+                            <feFlood flood-color="#F97316" flood-opacity="0.35"/>
+                            <feComposite in2="blur" operator="in"/>
+                            <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+                        </filter>
+                    </defs>
+                    <!-- Subtle orange glow behind rect -->
+                    <rect x="30" y="30" width="140" height="140" rx="20" fill="#F97316" opacity="0.15" filter="url(#orangeGlow)"/>
+                    <!-- Dark rounded rectangle -->
+                    <rect x="30" y="30" width="140" height="140" rx="20" fill="url(#codeBg)"/>
+                    <!-- </> code symbol -->
+                    <!-- Left angle bracket < -->
+                    <polyline points="82,78 58,100 82,122" stroke="white" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                    <!-- Right angle bracket > -->
+                    <polyline points="118,78 142,100 118,122" stroke="white" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                    <!-- Forward slash / -->
+                    <line x1="108" y1="72" x2="92" y2="128" stroke="#F97316" stroke-width="7" stroke-linecap="round"/>
+                    <!-- Data accent dots (bottom-right) -->
+                    <circle cx="148" cy="152" r="4" fill="#F97316" opacity="0.8"/>
+                    <circle cx="160" cy="158" r="3" fill="#F97316" opacity="0.5"/>
+                    <circle cx="155" cy="145" r="2.5" fill="#F97316" opacity="0.35"/>
+                </svg>
+            </div>
+          </div>
+        </div>
+        <div class="floating-tag tag-1">Django</div>
+        <div class="floating-tag tag-2">Python</div>
+        <div class="floating-tag tag-3">REST API</div>
+        <div class="floating-tag tag-4">PostgreSQL</div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section section-alt" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-uz="// o'zim_haqimda" data-en="// about_me">// o'zim_haqimda</span>
+        <h2 class="section-title" data-uz="O'zim haqimda" data-en="About Me">O'zim haqimda</h2>
+      </div>
+      <div class="about-grid reveal">
+        <div class="about-text">
+          <p data-uz="Python backend yo'nalishiga ixtisoslashgan, ma'lumotlar bilan ishlash va server arxitekturasini to'g'ri loyihalashga qiziqadigan dasturchiman. Django va Django REST Framework yordamida REST API ishlab chiqish, ma'lumotlar bazasi strukturasini optimallashtirish hamda autentifikatsiya tizimlarini yaratish bo'yicha amaliy tajribaga egaman." data-en="I am a developer specialized in Python backend, interested in working with data and properly designing server architecture. I have practical experience in developing REST APIs with Django and Django REST Framework, optimizing database structures, and building authentication systems.">Python backend yo'nalishiga ixtisoslashgan, ma'lumotlar bilan ishlash va server arxitekturasini to'g'ri loyihalashga qiziqadigan dasturchiman. Django va Django REST Framework yordamida REST API ishlab chiqish, ma'lumotlar bazasi strukturasini optimallashtirish hamda autentifikatsiya tizimlarini yaratish bo'yicha amaliy tajribaga egaman.</p>
+          <p data-uz="Google Cybersecurity Professional Certificate egasi sifatida backend xavfsizligini ustuvor yo'nalish sifatida ko'raman." data-en="As a Google Cybersecurity Professional Certificate holder, I view backend security as a priority direction.">Google Cybersecurity Professional Certificate egasi sifatida backend xavfsizligini ustuvor yo'nalish sifatida ko'raman.</p>
+        </div>
+        <div class="about-info-cards">
+          <div class="info-card">
+            <div class="info-card-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <span class="info-card-label" data-uz="Manzil" data-en="Location">Manzil</span>
+              <span class="info-card-value" data-uz="Tuproqqal'a, Xorazm" data-en="Tuproqqal'a, Khorezm">Tuproqqal'a, Xorazm</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <span class="info-card-label" data-uz="Email" data-en="Email">Email</span>
+              <span class="info-card-value">zulayxoilxomova@gmail.com</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div>
+              <span class="info-card-label" data-uz="Tillar" data-en="Languages">Tillar</span>
+              <span class="info-card-value" data-uz="O'zbek, English (B2), Русский" data-en="Uzbek (native), English (B2), Russian">O'zbek, English (B2), Русский</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-uz="// ko'nikmalar_tahlili" data-en="// skills_analysis">// ko'nikmalar_tahlili</span>
+        <h2 class="section-title" data-uz="Ko'nikmalar" data-en="Skills">Ko'nikmalar</h2>
+        <p class="section-subtitle" data-uz="Texnik ko'nikmalarim darajasi" data-en="My technical skill levels">Texnik ko'nikmalarim darajasi</p>
+      </div>
+      <div class="skills-chart reveal">
+        <div class="chart-item" data-skill="Python" data-percent="90">
+          <div class="chart-label">Python</div>
+          <div class="chart-bar-wrapper">
+            <div class="chart-bar" style="--target-width: 90%;">
+              <span class="chart-value">90%</span>
+            </div>
+          </div>
+        </div>
+        <div class="chart-item" data-skill="Django / DRF" data-percent="85">
+          <div class="chart-label">Django / DRF</div>
+          <div class="chart-bar-wrapper">
+            <div class="chart-bar" style="--target-width: 85%;">
+              <span class="chart-value">85%</span>
+            </div>
+          </div>
+        </div>
+        <div class="chart-item" data-skill="PostgreSQL / SQLite" data-percent="80">
+          <div class="chart-label">PostgreSQL / SQLite</div>
+          <div class="chart-bar-wrapper">
+            <div class="chart-bar" style="--target-width: 80%;">
+              <span class="chart-value">80%</span>
+            </div>
+          </div>
+        </div>
+        <div class="chart-item" data-skill="REST API" data-percent="85">
+          <div class="chart-label">REST API</div>
+          <div class="chart-bar-wrapper">
+            <div class="chart-bar" style="--target-width: 85%;">
+              <span class="chart-value">85%</span>
+            </div>
+          </div>
+        </div>
+        <div class="chart-item" data-skill="Database Modeling" data-percent="75">
+          <div class="chart-label">Database Modeling</div>
+          <div class="chart-bar-wrapper">
+            <div class="chart-bar" style="--target-width: 75%;">
+              <span class="chart-value">75%</span>
+            </div>
+          </div>
+        </div>
+        <div class="chart-item" data-skill="JWT Authentication" data-percent="80">
+          <div class="chart-label">JWT Authentication</div>
+          <div class="chart-bar-wrapper">
+            <div class="chart-bar" style="--target-width: 80%;">
+              <span class="chart-value">80%</span>
+            </div>
+          </div>
+        </div>
+        <div class="chart-item" data-skill="Git / GitHub" data-percent="75">
+          <div class="chart-label">Git / GitHub</div>
+          <div class="chart-bar-wrapper">
+            <div class="chart-bar" style="--target-width: 75%;">
+              <span class="chart-value">75%</span>
+            </div>
+          </div>
+        </div>
+        <div class="chart-item" data-skill="Linux" data-percent="65">
+          <div class="chart-label">Linux</div>
+          <div class="chart-bar-wrapper">
+            <div class="chart-bar" style="--target-width: 65%;">
+              <span class="chart-value">65%</span>
+            </div>
+          </div>
+        </div>
+        <div class="chart-item" data-skill="Cybersecurity" data-percent="70">
+          <div class="chart-label" data-uz="Kiberxavfsizlik" data-en="Cybersecurity">Kiberxavfsizlik</div>
+          <div class="chart-bar-wrapper">
+            <div class="chart-bar" style="--target-width: 70%;">
+              <span class="chart-value">70%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="chart-axis reveal">
+        <span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-uz="// loyihalar_ro'yxati" data-en="// projects_list">// loyihalar_ro'yxati</span>
+        <h2 class="section-title" data-uz="Loyihalar" data-en="Projects">Loyihalar</h2>
+        <p class="section-subtitle" data-uz="Amaliy tajribadagi ishlanmalar" data-en="Practical development work">Amaliy tajribadagi ishlanmalar</p>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card reveal">
+          <div class="project-index">01</div>
+          <h3 class="project-name">Student Analytics Backend</h3>
+          <div class="project-tags">
+            <span class="tag">Django</span>
+            <span class="tag">PostgreSQL</span>
+          </div>
+          <p class="project-desc" data-uz="O'quvchilar natijalarini tahlil qilish tizimi — talabalar baholari va ko'rsatkichlarini kuzatish uchun backend yechim" data-en="Student results analysis system — backend solution for tracking student grades and performance metrics">O'quvchilar natijalarini tahlil qilish tizimi — talabalar baholari va ko'rsatkichlarini kuzatish uchun backend yechim</p>
+          <div class="project-features">
+            <span data-uz="Ma'lumotlar tahlili" data-en="Data Analysis">Ma'lumotlar tahlili</span>
+            <span data-uz="Hisobotlar" data-en="Reports">Hisobotlar</span>
+            <span>API Endpoints</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-index">02</div>
+          <h3 class="project-name">Finance Tracker API</h3>
+          <div class="project-tags">
+            <span class="tag">Django REST</span>
+          </div>
+          <p class="project-desc" data-uz="Moliyaviy operatsiyalarni boshqarish API — daromad va xarajatlarni kuzatish, budjet tahlili" data-en="Financial operations management API — income and expense tracking, budget analysis">Moliyaviy operatsiyalarni boshqarish API — daromad va xarajatlarni kuzatish, budjet tahlili</p>
+          <div class="project-features">
+            <span data-uz="CRUD operatsiyalar" data-en="CRUD Operations">CRUD operatsiyalar</span>
+            <span data-uz="Filterlash" data-en="Filtering">Filterlash</span>
+            <span>Serializers</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-index">03</div>
+          <h3 class="project-name">Library Management Backend</h3>
+          <div class="project-tags">
+            <span class="tag">Django</span>
+          </div>
+          <p class="project-desc" data-uz="Kitoblar va foydalanuvchilarni boshqarish — kutubxona tizimini raqamlashtirish" data-en="Books and users management — digitizing library system">Kitoblar va foydalanuvchilarni boshqarish — kutubxona tizimini raqamlashtirish</p>
+          <div class="project-features">
+            <span data-uz="Foydalanuvchi boshqaruvi" data-en="User Management">Foydalanuvchi boshqaruvi</span>
+            <span data-uz="Qidiruv" data-en="Search">Qidiruv</span>
+            <span data-uz="Ma'lumotlar bazasi" data-en="Database">Ma'lumotlar bazasi</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-index">04</div>
+          <h3 class="project-name">Secure Registration Service</h3>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Django</span>
+          </div>
+          <p class="project-desc" data-uz="Xavfsiz ro'yxatdan o'tish tizimi — JWT autentifikatsiya va validatsiya bilan himoyalangan" data-en="Secure registration system — protected with JWT authentication and validation">Xavfsiz ro'yxatdan o'tish tizimi — JWT autentifikatsiya va validatsiya bilan himoyalangan</p>
+          <div class="project-features">
+            <span>JWT Auth</span>
+            <span data-uz="Validatsiya" data-en="Validation">Validatsiya</span>
+            <span data-uz="Xavfsizlik" data-en="Security">Xavfsizlik</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EXPERIENCE & EDUCATION ===================== -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-uz="// tajriba_va_ta'lim" data-en="// experience_education">// tajriba_va_ta'lim</span>
+        <h2 class="section-title" data-uz="Tajriba va Ta'lim" data-en="Experience & Education">Tajriba va Ta'lim</h2>
+      </div>
+      <div class="timeline-grid">
+
+        <!-- Experience Column -->
+        <div class="timeline-column reveal">
+          <h3 class="timeline-column-title">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 7V5a4 4 0 0 0-8 0v2"/></svg>
+            <span data-uz="Tajriba" data-en="Experience">Tajriba</span>
+          </h3>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2024 — <span data-uz="Hozir" data-en="Present">Hozir</span></div>
+            <h4 class="timeline-role">Python Backend Developer</h4>
+            <p class="timeline-org" data-uz="Mustaqil loyihalar" data-en="Independent Projects">Mustaqil loyihalar</p>
+            <p class="timeline-detail" data-uz="Django ma'lumotlar bazasi bilan ishlovchi backend, API endpointlar, PostgreSQL relational, server-side validation, login xavfsizlik" data-en="Django backend with database integration, API endpoints, PostgreSQL relational, server-side validation, login security">Django ma'lumotlar bazasi bilan ishlovchi backend, API endpointlar, PostgreSQL relational, server-side validation, login xavfsizlik</p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2024 — <span data-uz="Hozir" data-en="Present">Hozir</span></div>
+            <h4 class="timeline-role">Backend Developer</h4>
+            <p class="timeline-org">Muhammad Al-Xorazmiy Vorislari</p>
+            <p class="timeline-detail" data-uz="Backend arxitektura, REST API, Database Modeling, real loyiha mashg'ulotlar" data-en="Backend architecture, REST API, Database Modeling, real project exercises">Backend arxitektura, REST API, Database Modeling, real loyiha mashg'ulotlar</p>
+          </div>
+        </div>
+
+        <!-- Education Column -->
+        <div class="timeline-column reveal">
+          <h3 class="timeline-column-title">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/></svg>
+            <span data-uz="Ta'lim" data-en="Education">Ta'lim</span>
+          </h3>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2024 — <span data-uz="Hozir" data-en="Present">Hozir</span></div>
+            <h4 class="timeline-role" data-uz="Muhammad Al-Xorazmiy Vorislari" data-en="Heirs of Muhammad Al-Khwarizmi">Muhammad Al-Xorazmiy Vorislari</h4>
+            <p class="timeline-detail" data-uz="Python, Django, Backend Development, PostgreSQL bo'yicha chuqurlashtirilgan kurslar" data-en="Advanced courses in Python, Django, Backend Development, PostgreSQL">Python, Django, Backend Development, PostgreSQL bo'yicha chuqurlashtirilgan kurslar</p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date" data-uz="Hozirda" data-en="Current">Hozirda</div>
+            <h4 class="timeline-role" data-uz="11-sinf o'quvchisi" data-en="11th Grade Student">11-sinf o'quvchisi</h4>
+            <p class="timeline-org" data-uz="2-son umumta'lim maktabi, Tuproqqal'a tumani" data-en="School #2, Tuproqqal'a district">2-son umumta'lim maktabi, Tuproqqal'a tumani</p>
+            <p class="timeline-detail" data-uz="Xorazm viloyati, Tuproqqal'a tumani" data-en="Khorezm region, Tuproqqal'a district">Xorazm viloyati, Tuproqqal'a tumani</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CERTIFICATES ===================== -->
+  <section class="section section-alt" id="certificates">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-uz="// sertifikatlar" data-en="// certificates">// sertifikatlar</span>
+        <h2 class="section-title" data-uz="Sertifikatlar" data-en="Certificates">Sertifikatlar</h2>
+      </div>
+      <div class="certificates-grid">
+        <div class="cert-card reveal">
+          <div class="cert-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 15l-2 5 2-1 2 1-2-5z"/><circle cx="12" cy="9" r="6"/><path d="M9 9l1.5 1.5L14 7"/></svg>
+          </div>
+          <div class="cert-info">
+            <h3 class="cert-name">Google Cybersecurity Professional Certificate</h3>
+            <p class="cert-issuer">Coursera — Google</p>
+            <p class="cert-desc" data-uz="Tarmoq xavfsizligi, xavflarni boshqarish, xavfsizlik vositalari va texnologiyalari bo'yicha professional sertifikat" data-en="Professional certificate covering network security, threat management, security tools and technologies">Tarmoq xavfsizligi, xavflarni boshqarish, xavfsizlik vositalari va texnologiyalari bo'yicha professional sertifikat</p>
+            <a href="https://www.coursera.org/account/accomplishments/professional-cert/KEN81WIDQDMA" target="_blank" rel="noopener noreferrer" class="cert-link" data-uz="Sertifikatni ko'rish" data-en="View Certificate">
+              <span>Sertifikatni ko'rish</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg>
+            </a>
+          </div>
+          <div class="cert-badge" data-uz="Tasdiqlangan" data-en="Verified">Tasdiqlangan</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-uz="// bog'lanish" data-en="// get_in_touch">// bog'lanish</span>
+        <h2 class="section-title" data-uz="Bog'lanish" data-en="Get in Touch">Bog'lanish</h2>
+        <p class="section-subtitle" data-uz="Hamkorlik yoki savol bo'lsa, bemalol yozing" data-en="Feel free to reach out for collaboration or questions">Hamkorlik yoki savol bo'lsa, bemalol yozing</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <span class="contact-item-label">Email</span>
+              <a href="mailto:zulayxoilxomova@gmail.com" class="contact-item-value">zulayxoilxomova@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <span class="contact-item-label" data-uz="Manzil" data-en="Location">Manzil</span>
+              <span class="contact-item-value" data-uz="Tuproqqal'a tumani, Xorazm viloyati" data-en="Tuproqqal'a district, Khorezm region">Tuproqqal'a tumani, Xorazm viloyati</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </div>
+            <div>
+              <span class="contact-item-label">GitHub</span>
+              <a href="https://github.com/Zulayxo34" target="_blank" rel="noopener noreferrer" class="contact-item-value">GitHub</a>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-group">
+            <label for="name" data-uz="Ismingiz" data-en="Your Name">Ismingiz</label>
+            <input type="text" id="name" name="name" required placeholder=" " autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="email" data-uz="Email manzilingiz" data-en="Your Email">Email manzilingiz</label>
+            <input type="email" id="email" name="email" required placeholder=" " autocomplete="email" />
+          </div>
+          <div class="form-group">
+            <label for="message" data-uz="Xabaringiz" data-en="Your Message">Xabaringiz</label>
+            <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" data-uz="Yuborish" data-en="Send Message">Yuborish</button>
+          <div class="form-status" id="formStatus"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="footer-logo"><span class="logo-bracket">{</span> Zulayho Ilhomova <span class="logo-bracket">}</span></span>
+          <p class="footer-tagline" data-uz="Python Backend Developer" data-en="Python Backend Developer">Python Backend Developer</p>
+        </div>
+        <div class="footer-links">
+          <a href="#about" data-uz="O'zim haqimda" data-en="About">O'zim haqimda</a>
+          <a href="#skills" data-uz="Ko'nikmalar" data-en="Skills">Ko'nikmalar</a>
+          <a href="#projects" data-uz="Loyihalar" data-en="Projects">Loyihalar</a>
+          <a href="#contact" data-uz="Bog'lanish" data-en="Contact">Bog'lanish</a>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Zulayho Ilhomova. <span data-uz="Barcha huquqlar himoyalangan." data-en="All rights reserved.">Barcha huquqlar himoyalangan.</span></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
